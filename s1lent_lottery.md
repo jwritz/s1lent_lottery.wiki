@@ -1,5 +1,3 @@
-# s1lent_lottery
-
 ## Features
 * Automatic scheduled drawings 
 * UI for purchasing lottery tickets
