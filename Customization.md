@@ -35,3 +35,17 @@ To customize lotteries and prizes go to `s1lent_lottery_config.lua` and look at 
     * id : 0
     * date : the next date that your lottery will be drawn (may be the current day)
     * numbers : Leave the numbers column for your lottery as `(null)`
+
+### Prizes
+Example LotteryPrizes Percents:
+```
+[1] = {5, 10, 25, 35, 100}
+```
+* Explanation: These values are the percentage of the value for the lottery drawing that matching a certain amount of numbers gets
+  * In the example: If players match 1 number, they get 5% of the value for the lottery, if they match all 5 numbers they get 100% of the value for the lottery
+  * **There must be the same number of percents as there are numNumbers for the lottery drawing**
+* To add a new LotteryPrizes Percent:
+  * Copy and paste the last prize percents, or example above, below the last LotteryPrize Percents (Make sure to have a `,` between lotteries)
+  * Change the index number (in []) to the last index + 1, or a number that is not already in use
+  * Use the index value as your `prizePercents`
+  * **There must be the same number of percents as there are numNumbers for the lottery drawing**
