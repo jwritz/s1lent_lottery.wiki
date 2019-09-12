@@ -1,4 +1,3 @@
-## Customization
 To customize lotteries and prizes go to `s1lent_lottery_config.lua` and look at the below information
 ### Lotteries
 * Example Lottery: 
