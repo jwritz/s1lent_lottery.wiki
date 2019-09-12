@@ -2,4 +2,4 @@
 * `<CD01>` The drawing listed is not in the database. Each drawing must be in the database for the first drawing.
 * `<GND01>` The drawing listed is not in the database. Each drawing must be in the database for the first drawing.
 * `<GDU01>` The drawing listed is in the database, but not in the config.
-* For other errors or issues please report them in the [Error Section](https://github.com/jwritz/s1lent_lottery/issues)
+* For other errors or issues please report them in the [Issues Section](https://github.com/jwritz/s1lent_lottery/issues)
