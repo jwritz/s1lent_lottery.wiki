@@ -1,4 +1,12 @@
-## [v1.0.1](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.1) (_latest_)
+## [v1.0.2](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.2) (_latest_)
+* Added My Tickets menu to display player's tickets with ticket info (draw time/date, prize(if drawn), picked numbers)
+  * Changed .sql for lottery_tickets to include date and time of drawing
+  * **IMPORTANT** If updating from a previous version, import `s1lent_lottery/updates/s1lent_lottery_update)v1.0.2.sql` into your database.
+* Added prize display on ticket purchase menu (hover over button to display values), displays prize for each X number of matches
+* Added different notification if players try to redeem tickets when they do not have any tickets available to be redeemed
+* *Remember when updating, config changes need to be transferred to new version*
+
+## [v1.0.1](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.1)
 * Added additional error checking for the database. Ensures that each drawing is initially created.
 * Added error codes to errors (<>)
 
