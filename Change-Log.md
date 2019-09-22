@@ -1,3 +1,9 @@
+## [v1.0.4](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.4)
+* Added Pool Prize option to `prize` in lottery config. This allows the prize values to dynamically change based on purchases made by players (configurable percent of ticket price)
+  * SQL:
+    * Added `pool` column to lottery_drawings
+    * Created v1.0.4 update .sql
+* Added print statements to server for displaying when drawings are drawn and time between drawings (wait time)
 ## [v1.0.2](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.2) (_latest_)
 * Added My Tickets menu to display player's tickets with ticket info (draw time/date, prize(if drawn), picked numbers)
   * Changed .sql for lottery_tickets to include date and time of drawing
