@@ -19,8 +19,13 @@ To customize lotteries and prizes go to `s1lent_lottery_config.lua` and look at 
   * drawTimeHr : Hour that the lottery will be held (in 24 hour format)
   * drawTimeMin : Minute that the lottery will be held 
   * ticketCost : Cost of each ticket
-  * prize : Must be `amt`, may be utilized in future update
-  * value : Prize value for the grand prize (100%)
+  * prize : Lottery type
+    * `amt` Lottery has static prize ($)
+    * `pool` Lottery prize changes dynamically based on ticket purchases by players (*Requires `startValue`*)
+  * value : 
+    * Prize `amt` : Prize value for the grand prize (100%)
+    * Prize `pool` : Percent of ticket cost that goes into pool total
+  * startValue : Sets base/start value of the lottery (*Required if prize type is `pool`*)
   * range : Range of numbers players will be able to choose from {lowestValue, highestValue} (optional)
   * numNumbers : Number of numbers players must choose when purchasing a ticket (optional)
     * *Must* be less than the numbers available in the range
