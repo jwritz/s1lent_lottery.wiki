@@ -1,14 +1,14 @@
-## [v1.0.4](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.4) (_latest_)
+## [v1.0.4](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.4) Pool Lottery (_latest_)
 * Added Pool Prize option to `prize` in lottery config. This allows the prize values to dynamically change based on purchases made by players (configurable percent of ticket price)
   * SQL:
     * Added `pool` column to lottery_drawings
     * Created v1.0.4 update .sql
 * Added print statements to server for displaying when drawings are drawn and time between drawings (wait time)
-## [v1.0.3](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.3)
+## [v1.0.3](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.3) Graphics Update
 * Added lottoTicket image
 * Adjusted colors throughout to match image
 ### __*IMPORTANT If updating from v1.0.1 or earlier, please read [v1.0.2 change log](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.2)*__
-## [v1.0.2](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.2)
+## [v1.0.2](https://github.com/jwritz/s1lent_lottery/releases/tag/v1.0.2) My Tickets
 * Added My Tickets menu to display player's tickets with ticket info (draw time/date, prize(if drawn), picked numbers)
   * Changed .sql for lottery_tickets to include date and time of drawing
   * **IMPORTANT** If updating from a previous version, import `s1lent_lottery/updates/s1lent_lottery_update)v1.0.2.sql` into your database. See [Updating Database](https://github.com/jwritz/s1lent_lottery/wiki/Updating)
